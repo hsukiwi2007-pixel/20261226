@@ -1,0 +1,28 @@
+<!DOCTYPE html> <!-- 宣告文件類型為 HTML5 -->
+<html lang="zh-Hant"> <!-- 設定語系為繁體中文 -->
+<head> <!-- 標頭開始 -->
+  <meta charset="UTF-8"> <!-- 字元編碼 -->
+  <title>慶典之夜・五國群島 3D 遊樂園</title> <!-- 標題 -->
+  <style> /* 樣式開始 */
+    body { margin: 0; overflow: hidden; background-color: #24163d; font-family: "Noto Sans TC", sans-serif; } /* 全螢幕無捲軸 */
+    canvas { display: block; } /* 避免畫布縫隙 */
+    #hud { /* 左上角集章進度與操作卡 */
+      position: fixed; top: 16px; left: 16px; padding: 12px 15px; border-radius: 14px;
+      background: rgba(24, 14, 42, 0.78); color: #f8f4ff; border: 1.5px solid rgba(255, 209, 102, 0.6);
+      backdrop-filter: blur(6px); pointer-events: none; font-size: 13px; line-height: 1.6; z-index: 5;
+      min-width: 240px;
+    } /* 結束 */
+    #hud strong { color: #ffd166; font-size: 14px; } /* 標題強調色 */
+  </style> <!-- 樣式結束 -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.min.js"></script> <!-- 引入 p5.js -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script> <!-- 引入 Three.js -->
+</head> <!-- 標頭結束 -->
+<body> <!-- 主體開始 -->
+  <div id="hud"> <!-- 左上角進度由 sketch.js 動態更新 -->
+    <strong>慶典之夜・五國群島 3D 遊樂園</strong><br>
+    先於右上角設定角色並按「開始玩」
+  </div> <!-- 結束 -->
+  <script src="scene.js"></script> <!-- 3D 場景 -->
+  <script src="sketch.js"></script> <!-- p5.js 主控、考題與特效 -->
+</body> <!-- 主體結束 -->
+</html> <!-- 結束 -->
